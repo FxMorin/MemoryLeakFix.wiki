@@ -1,4 +1,4 @@
-Currently, there are 4 memory leak fixes in the mod (v0.3.4).
+Currently, there are 4 memory leak fixes in the mod (v0.3.5).
 
 ### Client
 * The target and crosshair don't get released when going to the main menu, this in term actually causes the entire world to stay loaded.
