@@ -1,4 +1,7 @@
-Currently, there are 4 memory leak fixes in the mod (v0.3.5).
+Currently, there are 6 memory leak fixes in the mod (v0.7.0).
+
+### Both
+* Biome Temperature Leak Fix. Turns out crap loads of memory was being used by a biome temperature cache that didn't even work correctly. Now it does and you see a significant performance boost for large biome temperature operations while using a lot less memory
 
 ### Client
 * The target and crosshair don't get released when going to the main menu, this in term actually causes the entire world to stay loaded.
