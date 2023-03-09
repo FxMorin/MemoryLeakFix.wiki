@@ -1,4 +1,4 @@
-Currently, there are 6 memory leak fixes in the mod (v0.7.0).
+Currently, there are 7 memory leak fixes in the mod (v0.8.0).
 
 ### Both
 * Biome Temperature Leak Fix. Turns out crap loads of memory was being used by a biome temperature cache that didn't even work correctly. Now it does and you see a significant performance boost for large biome temperature operations while using a lot less memory
